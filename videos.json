@@ -1,0 +1,130 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Devil May Cry",
+      "type": "series",
+      "genres": ["Ação"],
+      "description": "Aventura intensa de Dante contra demônios.",
+      "poster": "https://upload.wikimedia.org/wikipedia/pt/e/e4/Devil_May_Cry_vol_1.jpg",
+      "episodes": {
+        "1": [
+          { "title": "Ep 1", "video": "https://ia600101.us.archive.org/33/items/ep-1-dublado-ptbr-1/Ep%201%20%28Dublado%29%20PTBR%20%281%29.mp4" },
+          { "title": "Ep 2", "video": "https://ia600800.us.archive.org/28/items/mr-dg-devil-may-cry-2-episo-dio-dublado-em-pt-br_20250923/Mr%20DG%20-%20DEVIL%20MAY%20CRY-%202%20EPIS%C3%93DIO%20%28DUBLADO%20EM%20PT-BR%29.mp4" },
+          { "title": "Ep 3", "video": "https://serv1.vlix.io/media/videos/h264/a69aa3dd005aa4233ef5.mp4" }
+
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Superman",
+      "type": "movie",
+      "genres": ["Ação", "Ficção Científica"],
+      "description": "O herói clássico em novas aventuras.",
+      "poster": "https://s3.amazonaws.com/rtvc-assets-senalcolombia.gov.co/s3fs-public/styles/imagen_noticia/public/field/image/Sin%20ti%CC%81tulo-1_0.jpg?itok=aXjCkk4i",
+      "episodes": {
+        "1": [
+          { "title": "Filme Completo", "video": "https://ia802803.us.archive.org/26/items/superman.-2025.mkv_20250930/Superman.2025.mkv.mp4" }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Stranger Things",
+      "type": "series",
+      "genres": ["Comédia"],
+      "description": "Risadas garantidas do começo ao fim.",
+      "poster": "https://uauposters.com.br/media/catalog/product/2/0/201906131341-uau-posters-series-seriado-stranger-things.jpg",
+      "episodes": {
+        "1": [
+          { "title": "Ep 1", "video": "https://archive.org/embed/Comedy_EP1" },
+          { "title": "Ep 2", "video": "https://archive.org/embed/Comedy_EP2" }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "title": "Supernatural",
+      "type": "series",
+      "genres": ["Ação", "Terror"],
+      "description": "Salvar pessoas, caçar coisas, o negócio da família",
+      "poster": "https://upload.wikimedia.org/wikipedia/pt/4/43/Supernatural-Temporada7_%28Blu-ray%29.jpg",
+      "episodes": {
+        "1": [
+          { "title": "Ep 1", "video": "https://serv1.vlix.io/media/videos/h264/98bf3225186673be3407.mp4" },
+          { "title": "Ep 2", "video": "https://serv1.vlix.io/media/videos/h264/dbc23a52e67027693f2b.mp4" },
+          { "title": "Ep 3", "video": "https://serv1.vlix.io/media/videos/h264/fe2da891b58a2dab18f8.mp4" },
+          { "title": "Ep 4", "video": "https://serv1.vlix.io/media/videos/h264/6dc429e80e953c58b6a7.mp4" },
+          { "title": "Ep 5", "video": "https://serv1.vlix.io/media/videos/h264/b64dbb5db76bf8fca6a8.mp4" },
+          { "title": "Ep 6", "video": "https://serv1.vlix.io/media/videos/h264/d3a21444047ed2d89458.mp4" },
+          { "title": "Ep 7", "video": "https://serv1.vlix.io/media/videos/h264/ea3a55fc271ced836453.mp4" },
+          { "title": "Ep 8", "video": "https://serv1.vlix.io/media/videos/h264/ec4519c4a0967c4c7cd4.mp4" },
+          { "title": "Ep 9", "video": "https://serv1.vlix.io/media/videos/h264/7499f644c3f11a717615.mp4" },
+          { "title": "Ep 10", "video": "https://serv1.vlix.io/media/videos/h264/41ee7925daa5a4dc0c25.mp4" },
+          { "title": "Ep 11", "video": "https://serv1.vlix.io/media/videos/h264/2e304ede659b734f79b0.mp4" },
+          { "title": "Ep 12", "video": "https://serv1.vlix.io/media/videos/h264/7d86bd7d17b9d3be0aaf.mp4" },
+          { "title": "Ep 13", "video": "https://serv1.vlix.io/media/videos/h264/c083e8df5de53eb5a025.mp4" },
+          { "title": "Ep 14", "video": "https://serv1.vlix.io/media/videos/h264/9948068b83e7179ea3da.mp4" },
+          { "title": "Ep 15", "video": "https://serv1.vlix.io/media/videos/h264/e42efbf7865f0bd5a2fa.mp4" },
+          { "title": "Ep 16", "video": "https://serv1.vlix.io/media/videos/h264/cf17c1e67506cdad9ac9.mp4" },
+          { "title": "Ep 17", "video": "https://serv1.vlix.io/media/videos/h264/cd35f8c7f8de44f85c08.mp4" },
+          { "title": "Ep 18", "video": "https://serv1.vlix.io/media/videos/h264/0af59aa9b22821248292.mp4" },
+          { "title": "Ep 19", "video": "https://serv1.vlix.io/media/videos/h264/d3ab420946fa19ebbbf5.mp4" }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Solo leveling",
+      "type": "series",
+      "genres": ["Ação", "Aventura", "Fantasia"],
+      "description": "O caçador mais fraco em uma jornada para virar o mais forte do mundo.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOWM2NzcxZjEtYjFjNC00NzQwLTg4MzQtMDZjYzcwMTdmYmY4XkEyXkFqcGc@._V1_.jpg",
+      "episodes": {
+        "1": [
+          { "title": "Ep 1", "video": "https://serv1.vlix.io/media/videos/h264/0e3024ac70a8120a2c82.mp4" }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "title": "Digimon Adventure",
+      "type": "series",
+      "genres": ["Ação", "Aventura", "Fantasia"],
+      "description": "Um grupo de crianças vivendo uma aventura no mundo Digital.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDc3ZmE2Y2EtNjNmMC00YmI0LWExMDMtYmI1YmUwNmY1ZmQxXkEyXkFqcGc@._V1_.jpg",
+      "episodes": {
+        "1": [
+          { "title": "Ep 1", "video": "https://serv1.vlix.io/media/videos/h264/03be54fa1cfdcb958c00.mp4" }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "Digimon X Evolution",
+      "type": "movie",
+      "genres": ["Ação", "Ficção Científica", "Aventura"],
+      "description": "Em um mundo digital à beira da extinção, Digimons lutam para salvar o seu mundo da aniquilação total.",
+      "poster": "https://preview.redd.it/anyone-remember-the-x-evolution-movie-i-saw-it-in-college-v0-7swh70pk9goa1.jpg?width=1080&crop=smart&auto=webp&s=978fc0e3832c40e95ce3137f8728a5f58c51f901",
+      "episodes": {
+        "1": [
+          { "title": "Filme Completo", "video": "https://ia601007.us.archive.org/27/items/kantsuna-digital-monster-x-evolution-1920x-1080-remastered/%5BKantsuna%5D%20Digital%20Monster%20X-Evolution%20%5B1920x1080%5D%5BRemastered%5D.mp4" }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "O Espetacular Homem-Aranha",
+      "type": "series",
+      "genres": ["Ação"],
+      "description": "Balançando entre arranha-céus Homem-Aranha chega para novas aventuras.",
+      "poster": "https://images.justwatch.com/poster/200710777/s332/temporada-1",
+      "episodes": {
+        "1": [
+          { "title": "Ep 1", "video": "https://serv1.vlix.io/media/videos/h264/d0eb4adc0279e79a9ec7.mp4" }
+        ]
+      }
+    }
+  ]
+}
